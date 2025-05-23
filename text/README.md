@@ -3,11 +3,14 @@
 Scripts to generate a healthy meal newsletter based on a user's health data.
 
 ### Instructions
-1. Create and activate virtual environment
+1. Install Ollama (https://ollama.com)
+2. Create and activate virtual environment
     - Run `python3 -m venv env` 
     - Run `source env/bin/activate`
-2. Install dependencies
+3. Install dependencies
     - Run `pip install -r requirements.txt`
-3. Navigate into /text to find necessary scripts
-    - Run `./generate_text.py ./data/data_file.txt` to generate newsletters without RAG
-    - Run `./generate_text_rag.py ./data/data_file.txt` to generate newsletters with RAG
+4. Navigate into `/text` to find necessary scripts
+    - Run `./generate_text.py ./data/example_data_file.txt` to generate newsletters without RAG
+    - Run `./generate_text_rag.py ./data/example_data_file.txt` to generate newsletters with RAG
+5. Responses appear in `/responses` or `/rag_responses` respectively
+6. Add data files to `./data` if needed
