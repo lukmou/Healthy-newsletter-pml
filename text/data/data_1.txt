@@ -7,6 +7,7 @@ Food trends: High-protein crusts (e.g., chickpea, cauliflower), plant-based chee
 Availability of ingredients: Fresh vegetables (e.g., tomatoes, zucchini, basil), alternative flours (almond, cauliflower), lean meats, vegan cheese available at major supermarkets
 
 Personal Data
+Name: Henrietta Lee
 Race: East Asian
 Sex: Female
 Occupation: Software Engineer (sedentary job)

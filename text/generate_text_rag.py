@@ -1,14 +1,14 @@
 import os
 import argparse
 import ollama
-from langchain.document_loaders import DirectoryLoader
-from langchain.document_loaders import TextLoader
+from langchain_community.document_loaders import DirectoryLoader
+from langchain_community.document_loaders import TextLoader
 from langchain_ollama import OllamaEmbeddings
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_community.vectorstores import Chroma
 from langchain_ollama import ChatOllama
-from langchain.retrievers import MultiQueryRetriever
-from langchain.prompts import PromptTemplate, ChatPromptTemplate
+from langchain.retrievers.multi_query import MultiQueryRetriever
+from langchain_core.prompts import PromptTemplate, ChatPromptTemplate
 from langchain_core.runnables import RunnablePassthrough
 from langchain_core.output_parsers import StrOutputParser
 

@@ -1,7 +1,7 @@
 #!/bin/bash
 
 export BASE_MODEL="llama3.2"
-export SYSTEM_PROMPT="text/settings/system.txt"
+export SYSTEM_PROMPT="./settings/system.txt"
 export TEMPERATURE=0.3
 export OUTPUT_DIR="./responses"
 
@@ -42,8 +42,7 @@ if [ -z "$data" ]; then
     exit 1
 fi
 
-CMD="python3 text/generate_text.py --base_model=$BASE_MODEL --system_prompt=$SYSTEM_PROMPT --temperature=$TEMPERATURE --data_file=$data"
-
+CMD="python3 generate_text.py --base_model=$BASE_MODEL --system_prompt=$SYSTEM_PROMPT --temperature=$TEMPERATURE --data_file=$data"
 
 if [ "$print_only" = false ]; then
     CMD+=" --output_dir=$OUTPUT_DIR"
@@ -52,4 +51,3 @@ else
 fi
 
 eval $CMD
-

@@ -39,6 +39,10 @@ def get_response(**kwargs):
             f.write(res['response'])
 
     ollama.delete("health-writer")
+    print("done")
+
+def main():
+    get_response()
 
 if __name__ == "__main__":
-    get_response()
+    main()
