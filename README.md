@@ -1,5 +1,12 @@
 # healthy-newsletter-pml
 
+download
+
+https://huggingface.co/Comfy-Org/flux1-schnell/tree/main
+
+Move the file to “healthy-newsletter-pml\ComfyUI\models\checkpoints”
+
+
 For windows
 
   ```
