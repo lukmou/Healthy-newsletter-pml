@@ -1,0 +1,183 @@
+## ComfyUI-Manager: installing dependencies done.
+[2025-05-29 03:12:34.423] ** ComfyUI startup time: 2025-05-29 03:12:34.423
+[2025-05-29 03:12:34.423] ** Platform: Windows
+[2025-05-29 03:12:34.423] ** Python version: 3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]
+[2025-05-29 03:12:34.423] ** Python executable: E:\healthy-newsletter-pml\env\Scripts\python.exe
+[2025-05-29 03:12:34.424] ** ComfyUI Path: E:\healthy-newsletter-pml\ComfyUI
+[2025-05-29 03:12:34.424] ** ComfyUI Base Folder Path: E:\healthy-newsletter-pml\ComfyUI
+[2025-05-29 03:12:34.424] ** User directory: E:\healthy-newsletter-pml\ComfyUI\user
+[2025-05-29 03:12:34.424] ** ComfyUI-Manager config path: E:\healthy-newsletter-pml\ComfyUI\user\default\ComfyUI-Manager\config.ini
+[2025-05-29 03:12:34.424] ** Log path: E:\healthy-newsletter-pml\ComfyUI\user\comfyui.log
+[ComfyUI-Manager] In Python 3.13 and above, PIP Fixer does not downgrade `numpy` below version 2.0. If you need to force a downgrade of `numpy`, please use `pip_auto_fix.list`.
+[2025-05-29 03:12:35.028] 
+Prestartup times for custom nodes:
+[2025-05-29 03:12:35.028]    1.8 seconds: E:\healthy-newsletter-pml\ComfyUI\custom_nodes\ComfyUI-Manager
+[2025-05-29 03:12:35.028] 
+[2025-05-29 03:12:36.362] Checkpoint files will always be loaded safely.
+[2025-05-29 03:12:36.506] Total VRAM 24564 MB, total RAM 64657 MB
+[2025-05-29 03:12:36.506] pytorch version: 2.7.0+cu118
+[2025-05-29 03:12:36.506] Set vram state to: NORMAL_VRAM
+[2025-05-29 03:12:36.507] Device: cuda:0 NVIDIA GeForce RTX 4090 : cudaMallocAsync
+[2025-05-29 03:12:37.575] Using pytorch attention
+[2025-05-29 03:12:38.953] Python version: 3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]
+[2025-05-29 03:12:38.953] ComfyUI version: 0.3.38
+[2025-05-29 03:12:38.998] ComfyUI frontend version: 1.21.2
+[2025-05-29 03:12:38.999] [Prompt Server] web root: E:\healthy-newsletter-pml\env\Lib\site-packages\comfyui_frontend_package\static
+[2025-05-29 03:12:39.003] Traceback (most recent call last):
+  File "E:\healthy-newsletter-pml\ComfyUI\nodes.py", line 2122, in load_custom_node
+    module_spec.loader.exec_module(module)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "E:\healthy-newsletter-pml\ComfyUI\comfy_extras\nodes_upscale_model.py", line 2, in <module>
+    from spandrel import ModelLoader, ImageModelDescriptor
+ModuleNotFoundError: No module named 'spandrel'
+
+[2025-05-29 03:12:39.003] Cannot import E:\healthy-newsletter-pml\ComfyUI\comfy_extras\nodes_upscale_model.py module for custom nodes: No module named 'spandrel'
+[2025-05-29 03:12:39.006] Traceback (most recent call last):
+  File "E:\healthy-newsletter-pml\ComfyUI\nodes.py", line 2122, in load_custom_node
+    module_spec.loader.exec_module(module)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "E:\healthy-newsletter-pml\ComfyUI\comfy_extras\nodes_canny.py", line 1, in <module>
+    from kornia.filters import canny
+ModuleNotFoundError: No module named 'kornia'
+
+[2025-05-29 03:12:39.007] Cannot import E:\healthy-newsletter-pml\ComfyUI\comfy_extras\nodes_canny.py module for custom nodes: No module named 'kornia'
+[2025-05-29 03:12:39.013] Traceback (most recent call last):
+  File "E:\healthy-newsletter-pml\ComfyUI\nodes.py", line 2122, in load_custom_node
+    module_spec.loader.exec_module(module)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "E:\healthy-newsletter-pml\ComfyUI\comfy_extras\nodes_morphology.py", line 4, in <module>
+    from kornia.morphology import dilation, erosion, opening, closing, gradient, top_hat, bottom_hat
+ModuleNotFoundError: No module named 'kornia'
+
+[2025-05-29 03:12:39.013] Cannot import E:\healthy-newsletter-pml\ComfyUI\comfy_extras\nodes_morphology.py module for custom nodes: No module named 'kornia'
+[2025-05-29 03:12:39.017] Traceback (most recent call last):
+  File "E:\healthy-newsletter-pml\ComfyUI\nodes.py", line 2122, in load_custom_node
+    module_spec.loader.exec_module(module)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "E:\healthy-newsletter-pml\ComfyUI\comfy_extras\nodes_audio.py", line 3, in <module>
+    import av
+ModuleNotFoundError: No module named 'av'
+
+[2025-05-29 03:12:39.017] Cannot import E:\healthy-newsletter-pml\ComfyUI\comfy_extras\nodes_audio.py module for custom nodes: No module named 'av'
+[2025-05-29 03:12:39.022] Traceback (most recent call last):
+  File "E:\healthy-newsletter-pml\ComfyUI\nodes.py", line 2122, in load_custom_node
+    module_spec.loader.exec_module(module)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "E:\healthy-newsletter-pml\ComfyUI\comfy_extras\nodes_lt.py", line 10, in <module>
+    import av
+ModuleNotFoundError: No module named 'av'
+
+[2025-05-29 03:12:39.022] Cannot import E:\healthy-newsletter-pml\ComfyUI\comfy_extras\nodes_lt.py module for custom nodes: No module named 'av'
+[2025-05-29 03:12:39.025] Traceback (most recent call last):
+  File "E:\healthy-newsletter-pml\ComfyUI\nodes.py", line 2122, in load_custom_node
+    module_spec.loader.exec_module(module)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "E:\healthy-newsletter-pml\ComfyUI\comfy_extras\nodes_load_3d.py", line 6, in <module>
+    from comfy_api.input_impl import VideoFromFile
+  File "E:\healthy-newsletter-pml\ComfyUI\comfy_api\input_impl\__init__.py", line 1, in <module>
+    from .video_types import VideoFromFile, VideoFromComponents
+  File "E:\healthy-newsletter-pml\ComfyUI\comfy_api\input_impl\video_types.py", line 2, in <module>
+    from av.container import InputContainer
+ModuleNotFoundError: No module named 'av'
+
+[2025-05-29 03:12:39.025] Cannot import E:\healthy-newsletter-pml\ComfyUI\comfy_extras\nodes_load_3d.py module for custom nodes: No module named 'av'
+[2025-05-29 03:12:39.026] Traceback (most recent call last):
+  File "E:\healthy-newsletter-pml\ComfyUI\nodes.py", line 2122, in load_custom_node
+    module_spec.loader.exec_module(module)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "E:\healthy-newsletter-pml\ComfyUI\comfy_extras\nodes_video.py", line 4, in <module>
+    import av
+ModuleNotFoundError: No module named 'av'
+
+[2025-05-29 03:12:39.026] Cannot import E:\healthy-newsletter-pml\ComfyUI\comfy_extras\nodes_video.py module for custom nodes: No module named 'av'
+[2025-05-29 03:12:39.031] Traceback (most recent call last):
+  File "E:\healthy-newsletter-pml\ComfyUI\nodes.py", line 2122, in load_custom_node
+    module_spec.loader.exec_module(module)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "E:\healthy-newsletter-pml\ComfyUI\comfy_api_nodes\canary.py", line 1, in <module>
+    import av
+ModuleNotFoundError: No module named 'av'
+
+[2025-05-29 03:12:39.031] Cannot import E:\healthy-newsletter-pml\ComfyUI\comfy_api_nodes\canary.py module for custom nodes: No module named 'av'
+[2025-05-29 03:12:39.081] ### Loading: ComfyUI-Manager (V3.32.5)
+[2025-05-29 03:12:39.082] [ComfyUI-Manager] network_mode: public
+[2025-05-29 03:12:39.253] ### ComfyUI Version: v0.3.38-1-g1c1687ab | Released on '2025-05-28'
+[2025-05-29 03:12:39.449] 
+Import times for custom nodes:
+[2025-05-29 03:12:39.449]    0.0 seconds: E:\healthy-newsletter-pml\ComfyUI\custom_nodes\websocket_image_save.py
+[2025-05-29 03:12:39.449]    0.4 seconds: E:\healthy-newsletter-pml\ComfyUI\custom_nodes\ComfyUI-Manager
+[2025-05-29 03:12:39.450] 
+[2025-05-29 03:12:39.451] WARNING: some comfy_api_nodes/ nodes did not import correctly. This may be because they are missing some dependencies.
+
+[2025-05-29 03:12:39.451] IMPORT FAILED: nodes_ideogram.py
+[2025-05-29 03:12:39.451] IMPORT FAILED: nodes_openai.py
+[2025-05-29 03:12:39.451] IMPORT FAILED: nodes_minimax.py
+[2025-05-29 03:12:39.452] IMPORT FAILED: nodes_veo2.py
+[2025-05-29 03:12:39.452] IMPORT FAILED: nodes_kling.py
+[2025-05-29 03:12:39.452] IMPORT FAILED: nodes_bfl.py
+[2025-05-29 03:12:39.452] IMPORT FAILED: nodes_luma.py
+[2025-05-29 03:12:39.452] IMPORT FAILED: nodes_recraft.py
+[2025-05-29 03:12:39.452] IMPORT FAILED: nodes_pixverse.py
+[2025-05-29 03:12:39.453] IMPORT FAILED: nodes_stability.py
+[2025-05-29 03:12:39.453] IMPORT FAILED: nodes_pika.py
+[2025-05-29 03:12:39.453] IMPORT FAILED: nodes_runway.py
+[2025-05-29 03:12:39.453] IMPORT FAILED: nodes_tripo.py
+[2025-05-29 03:12:39.453] IMPORT FAILED: nodes_rodin.py
+[2025-05-29 03:12:39.453] IMPORT FAILED: nodes_gemini.py
+[2025-05-29 03:12:39.453] 
+This issue might be caused by new missing dependencies added the last time you updated ComfyUI.
+[2025-05-29 03:12:39.453] Please do a: pip install -r requirements.txt
+[2025-05-29 03:12:39.453] 
+[2025-05-29 03:12:39.453] WARNING: some comfy_extras/ nodes did not import correctly. This may be because they are missing some dependencies.
+
+[2025-05-29 03:12:39.454] IMPORT FAILED: nodes_upscale_model.py
+[2025-05-29 03:12:39.454] IMPORT FAILED: nodes_canny.py
+[2025-05-29 03:12:39.454] IMPORT FAILED: nodes_morphology.py
+[2025-05-29 03:12:39.454] IMPORT FAILED: nodes_audio.py
+[2025-05-29 03:12:39.454] IMPORT FAILED: nodes_lt.py
+[2025-05-29 03:12:39.454] IMPORT FAILED: nodes_load_3d.py
+[2025-05-29 03:12:39.454] IMPORT FAILED: nodes_video.py
+[2025-05-29 03:12:39.454] 
+This issue might be caused by new missing dependencies added the last time you updated ComfyUI.
+[2025-05-29 03:12:39.454] Please do a: pip install -r requirements.txt
+[2025-05-29 03:12:39.454] 
+[2025-05-29 03:12:39.461] Starting server
+
+[2025-05-29 03:12:39.461] To see the GUI go to: http://127.0.0.1:8188
+[2025-05-29 03:12:39.492] [ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/alter-list.json
+[2025-05-29 03:12:39.521] [ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/extension-node-map.json
+[2025-05-29 03:12:39.534] [ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/github-stats.json
+[2025-05-29 03:12:39.562] [ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/custom-node-list.json
+[2025-05-29 03:12:39.574] [ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/model-list.json
+[2025-05-29 03:12:42.816] FETCH ComfyRegistry Data: 5/87
+[2025-05-29 03:12:46.183] FETCH ComfyRegistry Data: 10/87
+[2025-05-29 03:12:49.085] 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 98.5k/98.5k [00:00<00:00, 57.9MB/s]
+[2025-05-29 03:12:49.109] Extracted zip file to E:\healthy-newsletter-pml\ComfyUI\custom_nodes\comfyui-inspire-pack
+[2025-05-29 03:12:49.154] Install: pip packages
+[2025-05-29 03:12:49.550] FETCH ComfyRegistry Data: 15/87
+[2025-05-29 03:12:49.826] [ComfyUI-Manager] In Python 3.13 and above, PIP Fixer does not downgrade `numpy` below version 2.0. If you need to force a downgrade of `numpy`, please use `pip_auto_fix.list`.
+[2025-05-29 03:12:49.826] 
+[ComfyUI-Manager] Queued works are completed.
+{'install': 1}
+[2025-05-29 03:12:49.826] 
+After restarting ComfyUI, please refresh the browser.
+[2025-05-29 03:12:52.983] FETCH ComfyRegistry Data: 20/87
+[2025-05-29 03:12:56.384] FETCH ComfyRegistry Data: 25/87
+[2025-05-29 03:12:59.758] FETCH ComfyRegistry Data: 30/87
+[2025-05-29 03:13:03.181] FETCH ComfyRegistry Data: 35/87

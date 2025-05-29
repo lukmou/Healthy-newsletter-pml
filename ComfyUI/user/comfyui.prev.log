@@ -1,0 +1,27 @@
+## ComfyUI-Manager: installing dependencies done.
+[2025-05-29 03:13:05.994] ** ComfyUI startup time: 2025-05-29 03:13:05.994
+[2025-05-29 03:13:05.994] ** Platform: Windows
+[2025-05-29 03:13:05.994] ** Python version: 3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]
+[2025-05-29 03:13:05.994] ** Python executable: E:\healthy-newsletter-pml\env\Scripts\python.exe
+[2025-05-29 03:13:05.994] ** ComfyUI Path: E:\healthy-newsletter-pml\ComfyUI
+[2025-05-29 03:13:05.995] ** ComfyUI Base Folder Path: E:\healthy-newsletter-pml\ComfyUI
+[2025-05-29 03:13:05.995] ** User directory: E:\healthy-newsletter-pml\ComfyUI\user
+[2025-05-29 03:13:05.995] ** ComfyUI-Manager config path: E:\healthy-newsletter-pml\ComfyUI\user\default\ComfyUI-Manager\config.ini
+[2025-05-29 03:13:05.995] ** Log path: E:\healthy-newsletter-pml\ComfyUI\user\comfyui.log
+[2025-05-29 03:13:06.303] 
+#######################################################################
+[2025-05-29 03:13:06.303] [ComfyUI-Manager] Starting dependency installation/(de)activation for the extension
+[2025-05-29 03:13:06.303] 
+[2025-05-29 03:13:06.304] 
+## ComfyUI-Manager: EXECUTE => ['E:\\healthy-newsletter-pml\\env\\Scripts\\python.exe', '-m', 'pip', 'install', 'opencv-python']
+[2025-05-29 03:13:06.304] 
+## Execute management script for 'E:\healthy-newsletter-pml\ComfyUI\custom_nodes\comfyui-inspire-pack'
+[2025-05-29 03:13:07.156]   
+[ComfyUI-Manager] Startup script completed.
+[2025-05-29 03:13:07.301] #######################################################################
+[2025-05-29 03:13:07.301] 
+[ComfyUI-Manager] In Python 3.13 and above, PIP Fixer does not downgrade `numpy` below version 2.0. If you need to force a downgrade of `numpy`, please use `pip_auto_fix.list`.
+[2025-05-29 03:13:07.607] [ComfyUI-Manager] Restarting to reapply dependency installation.
+[2025-05-29 03:13:07.607] Command: ['"E:\\healthy-newsletter-pml\\env\\Scripts\\python.exe"', '"main.py"']
+[2025-05-29 03:13:07.607] --------------------------------------------------------------------------
+[2025-05-29 03:13:07.608] 
