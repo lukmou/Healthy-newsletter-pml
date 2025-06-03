@@ -10,7 +10,7 @@ Scripts to generate a healthy meal newsletter based on a user's health data.
 3. Install dependencies
     - Run `pip install -r requirements.txt`
 4. Navigate into `/text` to find necessary scripts
-    - Run `./generate_text.py ./data/example_data_file.txt` to generate newsletters without RAG
-    - Run `./generate_text_rag.py ./data/example_data_file.txt` to generate newsletters with RAG
+    - Run `./generate_text.sh ./data/example_data_file.txt` to generate newsletters without RAG
+    - Run `./generate_text_rag.sh ./data/example_data_file.txt` to generate newsletters with RAG
 5. Responses appear in `/responses` or `/rag_responses` respectively
 6. Add data files to `./data` if needed
