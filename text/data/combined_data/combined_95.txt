@@ -1,0 +1,25 @@
+Type of food: Salad Bowl
+
+General Data
+Season: Autumn
+Environmental factors: Cooler weather, warming dishes desired
+Food trends: Ancient grains, fermented sauces, colorful veggies
+Availability of ingredients: Seasonal vegetables (broccoli, kale, squash), tempeh, tofu, whole grains available
+
+Personal Data
+Name: Amina Hassan
+Race: Black
+Sex: Female
+Occupation: High school teacher (on her feet most of the day)
+Income: Middle income (~$50,000/year)
+Nationality: Nigerian-British
+Location: London, UK
+Age: 29
+Lifestyle: Active (dance classes weekly)
+Weight: 68 kg
+Height: 170 cm
+Dietary restrictions: Vegetarian
+Allergies: Peanuts
+Fitness goals: Build muscle, improve energy
+Health conditions: None
+Cooking skill level: Intermediate

@@ -1,0 +1,25 @@
+Type of food: Fried Rice
+
+General Data
+Season: Winter
+Environmental factors: Cold weather, hearty meals desired
+Food trends: Plant-based proteins (tofu, tempeh), gut-friendly spices (turmeric, ginger)
+Availability of ingredients: Root vegetables, lentils, legumes, coconut milk widely available
+
+Personal Data
+Name: Arjun Patel
+Race: South Asian
+Sex: Male
+Occupation: Financial Analyst (sedentary job)
+Income: Middle income (~$90,000/year)
+Nationality: Indian
+Location: New York, NY
+Age: 37
+Lifestyle: Moderately active (weekend soccer, yoga)
+Weight: 70 kg
+Height: 173 cm
+Dietary restrictions: None
+Allergies: Tree nuts
+Fitness goals: Lower cholesterol, improve flexibility
+Health conditions: High cholesterol
+Cooking skill level: Intermediate
