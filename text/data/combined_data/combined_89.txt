@@ -1,0 +1,25 @@
+Type of food: Pasta
+
+General Data
+Season: Spring
+Environmental factors: Mild weather, fresh veggie bowls trending
+Food trends: Ancient grains (quinoa, millet), tahini-based sauces, fermented veggies
+Availability of ingredients: Quinoa, leafy greens, seeds, fermented veggies readily available
+
+Personal Data
+Name: Chloe Nguyen
+Race: East Asian
+Sex: Female
+Occupation: Marketing Manager (moderately active job)
+Income: Middle income (~$75,000/year)
+Nationality: Vietnamese-Canadian
+Location: Calgary, AB
+Age: 26
+Lifestyle: Moderately active (gym classes)
+Weight: 60 kg
+Height: 163 cm
+Dietary restrictions: Vegetarian
+Allergies: Soy
+Fitness goals: Increase energy, maintain weight
+Health conditions: None
+Cooking skill level: Advanced

@@ -1,0 +1,25 @@
+Type of food: Fried Rice
+
+General Data
+Season: Spring
+Environmental factors: Moderate temperatures, people enjoy fresh and vibrant flavors
+Food trends: Microgreens, edible flowers, grain bowls, probiotic dressings
+Availability of ingredients: Fresh leafy greens, local berries, nuts, seeds, and fermented foods are widely available at farmers' markets
+
+Personal Data
+Name: Miguel Ramirez
+Race: Hispanic
+Sex: Male
+Occupation: Graphic Designer (sedentary job)
+Income: Middle income (~$55,000/year)
+Nationality: Mexican
+Location: Austin, TX
+Age: 28
+Lifestyle: Moderately active (cycling on weekends, daily walks)
+Weight: 80 kg
+Height: 175 cm
+Dietary restrictions: Lactose intolerant
+Allergies: None
+Fitness goals: Lose weight, improve digestion
+Health conditions: None
+Cooking skill level: Beginner

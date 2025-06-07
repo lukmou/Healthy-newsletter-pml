@@ -1,0 +1,25 @@
+Type of food: Smoothie
+
+General Data
+Season: Autumn
+Environmental factors: Cooler weather, comfort food season
+Food trends: Chickpea pasta, veggie-based sauces, plant-based proteins
+Availability of ingredients: Seasonal squashes, mushrooms, chickpea pasta widely available
+
+Personal Data
+Name: Oliver Smith
+Race: White
+Sex: Male
+Occupation: Project Manager (sedentary job)
+Income: Middle income (~$85,000/year)
+Nationality: British
+Location: Edinburgh, UK
+Age: 42
+Lifestyle: Lightly active (walks and occasional runs)
+Weight: 90 kg
+Height: 182 cm
+Dietary restrictions: None
+Allergies: None
+Fitness goals: Lose weight
+Health conditions: Pre-diabetic
+Cooking skill level: Beginner

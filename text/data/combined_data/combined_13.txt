@@ -1,0 +1,25 @@
+Type of food: Curry
+
+General Data
+Season: Summer
+Environmental factors: Hot weather, easy hydration options
+Food trends: Adaptogenic powders (e.g., ashwagandha, maca), plant-based proteins, tropical fruits
+Availability of ingredients: Mango, pineapple, coconut water, leafy greens available year-round in stores
+
+Personal Data
+Name: Priya Desai
+Race: South Asian
+Sex: Female
+Occupation: Nurse (active job)
+Income: Middle income (~$65,000/year)
+Nationality: Indian-Canadian
+Location: Toronto, ON
+Age: 31
+Lifestyle: Very active (runs 3x/week, lifts weights)
+Weight: 62 kg
+Height: 162 cm
+Dietary restrictions: Vegan
+Allergies: None
+Fitness goals: Improve endurance, maintain weight
+Health conditions: Mild anemia
+Cooking skill level: Intermediate
