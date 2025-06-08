@@ -2,7 +2,7 @@
 
 download
 
-https://huggingface.co/Comfy-Org/flux1-schnell/tree/main
+https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5/tree/main
 
 Move the file to “healthy-newsletter-pml\ComfyUI\models\checkpoints”
 
@@ -12,8 +12,7 @@ For windows
   ```
 Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 .\env\Scripts\Activate.ps1
-cd E:\healthy-newsletter-pml\ComfyUI\custom_nodes
-git clone https://github.com/ltdrdata/ComfyUI-Manager.git
+cd ....healthy-newsletter-pml\image\ComfyUI
 python main.py
   ```
 
