@@ -51,14 +51,14 @@ def generate_prompts(text):
 def save_or_print(prompts, path=None, print_only=False):
     positive_prompt, negative_prompt = prompts
     if print_only or path is None:
-        print("Positive Prompt:\n", positive_prompt, "\n")
+        print("Positive Prompt:\n", positive_prompt,)
         print("Negative Prompt:\n", negative_prompt)
     else:
         os.makedirs(os.path.dirname(path), exist_ok=True)
         with open(path, "w") as f:
-            f.write("Positive Prompt:\n")
-            f.write(positive_prompt + "\n\n")
-            f.write("Negative Prompt:\n")
+            f.write("positive:")
+            f.write(positive_prompt + "\n")
+            f.write("nagative:")
             f.write(negative_prompt + "\n")
         print(f"Saved prompts to: {path}")
 
