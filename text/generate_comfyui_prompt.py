@@ -1,14 +1,8 @@
 import os
-import argparse
 import re
+import argparse
 
-def parse_args():
-    parser = argparse.ArgumentParser(description="Generate positive and negative ComfyUI prompts from RAG output")
-    parser.add_argument('--input_file', required=True, type=str, help="Path to RAG output text file")
-    parser.add_argument('--output_file', type=str, help="File to save both prompts (positive and negative)")
-    parser.add_argument('--print_only', action='store_true', help="Print prompts instead of saving")
-    return parser.parse_args()
-
+# Reusing your existing extraction functions
 def extract_food_type(text):
     match = re.search(r"Type of food:\s*([A-Za-z ]+)", text, re.IGNORECASE)
     if match:
@@ -48,32 +42,34 @@ def generate_prompts(text):
 
     return positive_prompt, negative_prompt
 
-def save_or_print(prompts, path=None, print_only=False):
-    positive_prompt, negative_prompt = prompts
-    if print_only or path is None:
-        print("Positive Prompt:\n", positive_prompt,)
-        print("Negative Prompt:\n", negative_prompt)
-    else:
-        os.makedirs(os.path.dirname(path), exist_ok=True)
-        with open(path, "w") as f:
-            f.write("positive:")
-            f.write(positive_prompt + "\n")
-            f.write("nagative:")
-            f.write(negative_prompt + "\n")
-        print(f"Saved prompts to: {path}")
+def process_all_files(input_dir, output_dir):
+    os.makedirs(output_dir, exist_ok=True)
+
+    for filename in os.listdir(input_dir):
+        match = re.match(r"combined_(\d+)_rag_response\.md", filename)
+        if match:
+            file_num = match.group(1)
+            input_path = os.path.join(input_dir, filename)
+            output_path = os.path.join(output_dir, f"comfy_prompt_{file_num}.txt")
+            
+            with open(input_path, 'r', encoding='utf-8') as f:
+                text = f.read()
+            
+            positive, negative = generate_prompts(text)
+
+            with open(output_path, 'w', encoding='utf-8') as out_f:
+                out_f.write("positive:" + positive + "\n")
+                out_f.write("negative:" + negative + "\n")
+            
+            print(f"Processed: {filename} -> comfy_prompt_{file_num}.txt")
 
 def main():
-    args = parse_args()
+    parser = argparse.ArgumentParser(description="Batch process RAG responses to ComfyUI prompts")
+    parser.add_argument('--input_dir', required=True, help='Path to rag_responses folder')
+    parser.add_argument('--output_dir', required=True, help='Path to output ComfyDataText folder')
+    args = parser.parse_args()
 
-    with open(args.input_file, "r", encoding="utf-8") as f:
-        rag_text = f.read()
-
-    prompts = generate_prompts(rag_text)
-
-    base = os.path.splitext(args.input_file)[0]
-    output_file = args.output_file or f"{base}_comfyui_prompt.txt"
-
-    save_or_print(prompts, output_file, args.print_only)
+    process_all_files(args.input_dir, args.output_dir)
 
 if __name__ == "__main__":
     main()
