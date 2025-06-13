@@ -1,0 +1,25 @@
+Type of food: Smoothie
+
+General Data
+Season: Winter
+Environmental factors: Cold weather, comfort food desired
+Food trends: Bone broth, miso-based soups, seasonal root vegetables
+Availability of ingredients: Root vegetables (carrots, parsnips, turnips), broth bases, grains, beans readily available
+
+Personal Data
+Name: David Chen
+Race: East Asian
+Sex: Male
+Occupation: Accountant (sedentary job)
+Income: High income (~$100,000/year)
+Nationality: Chinese-American
+Location: Seattle, WA
+Age: 40
+Lifestyle: Moderately active (weekend hikes)
+Weight: 85 kg
+Height: 180 cm
+Dietary restrictions: Pescatarian
+Allergies: None
+Fitness goals: Lower cholesterol
+Health conditions: High cholesterol
+Cooking skill level: Intermediate

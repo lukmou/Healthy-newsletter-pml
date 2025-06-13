@@ -1,5 +1,6 @@
 # healthy-newsletter-pml
 
+<<<<<<< HEAD
 download
 
 https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5/tree/main
@@ -17,3 +18,6 @@ python main.py
   ```
 
 install ComfyUI Inspire Pack
+=======
+Find text generation instructions in the README in the text directory.
+>>>>>>> main

@@ -1,0 +1,25 @@
+Type of food: Soup
+
+General Data
+Season: Spring
+Environmental factors: Fresh, light meals desired
+Food trends: Brown rice sushi, plant-based fillings, sustainable seafood
+Availability of ingredients: Sushi-grade fish, seaweed, fresh veggies widely available
+
+Personal Data
+Name: Lucas Martin
+Race: White
+Sex: Male
+Occupation: Software Developer (sedentary job)
+Income: High income (~$120,000/year)
+Nationality: American
+Location: San Francisco, CA
+Age: 36
+Lifestyle: Moderately active (gym 2x/week)
+Weight: 77 kg
+Height: 178 cm
+Dietary restrictions: None
+Allergies: Shellfish
+Fitness goals: Maintain weight, improve gut health
+Health conditions: None
+Cooking skill level: Advanced

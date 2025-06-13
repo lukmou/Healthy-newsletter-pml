@@ -1,0 +1,25 @@
+Type of food: Smoothie
+
+General Data
+Season: Summer
+Environmental factors: Hot weather, finger foods, outdoor eating
+Food trends: Jackfruit carnitas, gluten-free tortillas, fermented salsa
+Availability of ingredients: Fresh veggies, tortillas, jackfruit, vegan cheese available at most stores
+
+Personal Data
+Name: Sofia Gonzalez
+Race: Hispanic
+Sex: Female
+Occupation: Event planner (on her feet often)
+Income: Middle income (~$70,000/year)
+Nationality: Mexican-American
+Location: Los Angeles, CA
+Age: 33
+Lifestyle: Very active (yoga, gym classes)
+Weight: 58 kg
+Height: 160 cm
+Dietary restrictions: Vegan
+Allergies: None
+Fitness goals: Improve core strength
+Health conditions: None
+Cooking skill level: Intermediate
